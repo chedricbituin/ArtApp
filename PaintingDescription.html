@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Heavens: The Three Realms of Power</title>
+<meta name="description" content="Artwork description of Beyond the Heavens: The Three Realms of Power, an Idealist painting of Zeus, Achilles, and Hades from Greek mythology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --storm:#14161c; --slate:#232833; --ash:#2b2226; --ember:#a4472f;
+  --parchment:#ebe4d2; --muted:#b8b2a3; --gold:#c9a44c;
+  --serif:"Cormorant Garamond","Palatino Linotype",Georgia,serif;
+  --sans:"Karla","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);font-size:1.05rem;line-height:1.75;color:var(--parchment);
+  background:linear-gradient(180deg,#1b2029 0%,#14161c 45%,#1c1417 75%,#2a1512 100%);
+  background-attachment:scroll;
+}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+
+/* Hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;text-align:center;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 0%,rgba(201,164,76,.22),transparent 60%)}
+.hero .wrap{position:relative;z-index:2;padding-top:5rem;padding-bottom:5rem}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:1;pointer-events:none;animation:flash 1.6s .5s ease-out 1}
+@keyframes flash{0%{opacity:0}6%{opacity:.55}12%{opacity:.05}20%{opacity:.35}100%{opacity:0}}
+.bolt{position:absolute;top:0;left:50%;width:min(520px,80vw);height:100%;transform:translateX(-50%);opacity:0;z-index:1;
+  animation:bolt 1.6s .5s ease-out 1}
+@keyframes bolt{0%{opacity:0}6%{opacity:.9}12%{opacity:.1}20%{opacity:.7}100%{opacity:0}}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.8rem,8vw,6rem);line-height:1.02;letter-spacing:.01em}
+.subtitle{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,3vw,2.1rem);color:var(--gold);margin-top:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:2.2rem}
+.chip{border:1px solid rgba(201,164,76,.5);border-radius:999px;padding:.35rem 1.1rem;font-size:.95rem;color:var(--parchment);background:rgba(20,22,28,.5)}
+.chip b{color:var(--gold);font-weight:700}
+.members{margin:2.4rem auto 0;padding-top:1.4rem;max-width:760px;border-top:1px solid rgba(201,164,76,.35)}
+.members-label{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.15rem;margin-bottom:.5rem}
+.members ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 0}
+.members li{font-family:var(--serif);font-size:1.3rem;font-weight:600;padding:0 1.1rem;line-height:1.5}
+.members li+li{border-left:1px solid rgba(235,228,210,.3)}
+.scroll-hint{margin-top:3rem;color:var(--muted);font-size:.95rem}
+
+/* Sections */
+section{padding:5rem 0}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4.5vw,3rem);line-height:1.1;margin-bottom:1.6rem}
+h2::after{content:"";display:block;width:64px;height:2px;background:var(--gold);margin-top:.9rem}
+.prose{max-width:68ch}
+.prose p+p{margin-top:1.2rem}
+.prose em{color:var(--gold);font-style:normal;font-weight:500}
+
+/* Character cards */
+.figures{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:2.4rem}
+.fig{border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);
+  transition:transform .35s ease,border-color .35s ease}
+.fig:hover{transform:translateY(-6px);border-color:rgba(201,164,76,.6)}
+.fig svg{display:block;width:100%;height:auto;background:#1d212b}
+.fig-body{padding:1.5rem 1.6rem 1.8rem}
+.fig-body h3{font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1.1}
+.fig-role{color:var(--gold);font-family:var(--serif);font-style:italic;font-size:1.2rem;margin:.2rem 0 .9rem}
+.fig-body p{font-size:1rem}
+.fig-power{margin-top:1rem;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.12);color:var(--muted);font-size:.95rem}
+.fig-power b{color:var(--parchment);font-weight:700}
+
+/* Realms */
+.realms{display:grid;gap:1.4rem;margin-top:2.4rem}
+.realm{display:grid;grid-template-columns:150px 1fr;gap:1.8rem;align-items:center;padding:2rem 2.2rem;border-radius:6px;border:1px solid rgba(255,255,255,.08);
+  transition:transform .35s ease,border-color .35s ease}
+.realm:hover{transform:translateX(6px);border-color:rgba(201,164,76,.6)}
+.realm.heavens{background:linear-gradient(120deg,#3a3f4d,#262b36)}
+.realm.mortal{background:linear-gradient(120deg,#2d2f38,#22252d)}
+.realm.under{background:linear-gradient(120deg,#3a2020,#231517)}
+.realm .tag{font-family:var(--serif);font-size:1.15rem;color:var(--muted);line-height:1.3}
+.realm .tag strong{display:block;font-size:2rem;color:var(--gold);font-weight:600}
+.under .tag strong{color:#e08a6a}
+.realm h3{font-family:var(--serif);font-size:1.7rem;font-weight:600;margin-bottom:.4rem}
+.realm .symbol{margin-top:.7rem;color:var(--muted);font-size:1rem}
+.realm .symbol span{color:var(--parchment)}
+
+/* Meaning */
+.meanings{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.2rem}
+.meaning{padding:1.8rem;border-top:3px solid var(--gold);background:rgba(255,255,255,.04);border-radius:0 0 6px 6px}
+.meaning h3{font-family:var(--serif);font-size:1.5rem;margin-bottom:.6rem}
+.meaning p{font-size:1rem}
+
+/* Message */
+.message{text-align:center;padding:6rem 0 7rem;background:radial-gradient(ellipse at 50% 100%,rgba(164,71,47,.28),transparent 65%)}
+.message h2{display:inline-block}
+.message h2::after{margin:.9rem auto 0}
+blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.3;max-width:24ch;margin:1.5rem auto 0}
+footer{padding:2.2rem 0;border-top:1px solid rgba(255,255,255,.1);text-align:center;color:var(--muted);font-size:.95rem}
+
+/* Single scroll reveal for the realms */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:800px){
+  .realm{grid-template-columns:1fr;gap:.6rem}
+  .meanings{grid-template-columns:1fr}
+  .figures{grid-template-columns:1fr}
+  .members li{width:100%;padding:0}
+  .members li+li{border-left:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .flash,.bolt{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .realm,.realm:hover,.fig,.fig:hover{transition:none;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="flash" aria-hidden="true"></div>
+  <svg class="bolt" viewBox="0 0 200 600" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <polyline points="110,0 90,140 130,150 80,300 120,310 60,480 100,600" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <polyline points="110,0 90,140 130,150 80,300 120,310 60,480 100,600" fill="none" stroke="#c9a44c" stroke-width="10" opacity=".25" stroke-linejoin="round"/>
+  </svg>
+  <div class="wrap">
+    <h1>Beyond the Heavens</h1>
+    <p class="subtitle">The Three Realms of Power</p>
+    <div class="chips">
+      <span class="chip"><b>Artistic approach:</b> Idealism</span>
+      <span class="chip"><b>Primary source:</b> Greek and Roman Mythology</span>
+    </div>
+    <div class="members">
+      <p class="members-label">Group members</p>
+      <ul>
+        <li>Bituin, Chedric Matthie D.</li>
+        <li>Capati, Jim Henricks G.</li>
+        <li>Funcion, Paolo Miguel Q.</li>
+        <li>Guevarra, James Nathanael M.</li>
+      </ul>
+    </div>
+    <p class="scroll-hint">Scroll down to descend through the realms</p>
+  </div>
+</header>
+
+<main>
+  <section id="description">
+    <div class="wrap">
+      <h2>Short description of the artwork</h2>
+      <div class="prose">
+        <p>Our artwork, <em>Beyond the Heavens: The Three Realms of Power</em>, brings together three figures from Greek mythology: Zeus, Achilles, and Hades. Each represents a different form of power. Zeus, king of the gods, appears among the clouds and lightning as a symbol of divine authority. Achilles, the legendary Greek hero, stands at the center in armor with a spear, representing courage, determination, and human heroism. Hades, ruler of the underworld, appears below, representing the realm of the dead and the mysteries of mortality.</p>
+        <p>We chose <em>Idealism</em> because the figures are presented in a majestic and heroic way rather than as ordinary people. Their elevated positions, dramatic setting, and contrasting environments emphasize their mythological importance. The lightning suggests Zeus’s divine power; Achilles’s armor and spear suggest readiness and bravery; and Hades’s underworld imagery suggests his connection to death and the unseen world.</p>
+        <p>Our interpretation connects the heavens, the mortal world, and the underworld in one composition. Through this arrangement, we explore how power can take different forms: authority, courage, and dominion over the unknown. We want viewers to consider that strength is not limited to physical force or status. It can also involve the courage to face difficult challenges and the responsibility that comes with power.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="figures">
+    <div class="wrap">
+      <h2>The three figures</h2>
+      <div class="prose"><p>Three figures from Greek mythology, each representing a different form of power.</p></div>
+      <div class="figures">
+
+        <article class="fig reveal">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of lightning among clouds, representing Zeus">
+            <circle cx="100" cy="100" r="92" fill="#2e3442"/>
+            <g stroke="#c9a44c" stroke-width="2" opacity=".45">
+              <line x1="100" y1="100" x2="100" y2="14"/><line x1="100" y1="100" x2="40" y2="40"/><line x1="100" y1="100" x2="160" y2="40"/>
+              <line x1="100" y1="100" x2="22" y2="100"/><line x1="100" y1="100" x2="178" y2="100"/>
+            </g>
+            <polygon points="114,22 70,106 98,106 82,180 134,88 104,88" fill="#c9a44c"/>
+            <g fill="#4d5568"><ellipse cx="55" cy="150" rx="42" ry="20"/><ellipse cx="105" cy="160" rx="46" ry="22"/><ellipse cx="150" cy="148" rx="38" ry="19"/></g>
+          </svg>
+          <div class="fig-body">
+            <h3>Zeus</h3>
+            <p class="fig-role">King of the gods</p>
+            <p>Zeus appears among the clouds and lightning as a symbol of divine authority. The lightning suggests his divine power.</p>
+            <p class="fig-power"><b>Realm:</b> the Heavens<br><b>Form of power:</b> authority</p>
+          </div>
+        </article>
+
+        <article class="fig reveal">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a helmet and spear, representing Achilles">
+            <circle cx="100" cy="100" r="92" fill="#2d2f38"/>
+            <path d="M68,66 Q88,18 132,50 Q108,46 104,66 Z" fill="#a4472f"/>
+            <path d="M55,120 L55,95 A35,35 0 0 1 125,95 L125,120 Z" fill="#8a8f9c"/>
+            <path d="M55,120 L62,162 L80,162 L80,120 Z" fill="#7a7f8c"/>
+            <path d="M125,120 L118,162 L100,162 L100,120 Z" fill="#7a7f8c"/>
+            <rect x="80" y="104" width="20" height="26" fill="#1d212b"/>
+            <rect x="88" y="98" width="4" height="32" fill="#8a8f9c"/>
+            <line x1="152" y1="40" x2="152" y2="186" stroke="#ebe4d2" stroke-width="4"/>
+            <polygon points="152,16 144,44 160,44" fill="#c9a44c"/>
+          </svg>
+          <div class="fig-body">
+            <h3>Achilles</h3>
+            <p class="fig-role">The legendary Greek hero</p>
+            <p>Achilles stands at the center in armor with a spear, representing courage, determination, and human heroism. His armor and spear suggest readiness and bravery.</p>
+            <p class="fig-power"><b>Realm:</b> the mortal world<br><b>Form of power:</b> courage</p>
+          </div>
+        </article>
+
+        <article class="fig reveal">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a crown and a skull scepter among flames, representing Hades">
+            <circle cx="100" cy="100" r="92" fill="#3a2020"/>
+            <path d="M24,184 Q10,140 38,112 Q42,146 62,158 Z" fill="#a4472f" opacity=".8"/>
+            <path d="M176,184 Q190,140 162,112 Q158,146 138,158 Z" fill="#a4472f" opacity=".8"/>
+            <path d="M52,82 L66,44 L86,70 L100,32 L114,70 L134,44 L148,82 Z" fill="#c9a44c"/>
+            <rect x="52" y="82" width="96" height="12" fill="#b08c3c"/>
+            <rect x="96" y="150" width="8" height="40" fill="#6b5a3a"/>
+            <circle cx="100" cy="126" r="26" fill="#ebe4d2"/>
+            <rect x="89" y="142" width="22" height="12" fill="#ebe4d2"/>
+            <circle cx="90" cy="123" r="6" fill="#1d212b"/><circle cx="110" cy="123" r="6" fill="#1d212b"/>
+            <polygon points="100,130 96,139 104,139" fill="#1d212b"/>
+          </svg>
+          <div class="fig-body">
+            <h3>Hades</h3>
+            <p class="fig-role">Ruler of the underworld</p>
+            <p>Hades appears below, representing the realm of the dead and the mysteries of mortality. His underworld imagery suggests his connection to death and the unseen world.</p>
+            <p class="fig-power"><b>Realm:</b> the Underworld<br><b>Form of power:</b> dominion over the unknown</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="realms">
+    <div class="wrap">
+      <h2>The three realms of power</h2>
+      <div class="prose"><p>The painting reads from top to bottom, moving from the heavens, through the mortal world, to the underworld.</p></div>
+      <div class="realms">
+        <article class="realm heavens reveal">
+          <div class="tag">Top<strong>The Heavens</strong></div>
+          <div>
+            <h3>Zeus: divine authority</h3>
+            <p>King of the gods, he appears among the clouds and lightning as a symbol of divine authority.</p>
+            <p class="symbol">Lightning: <span>Zeus’s divine power</span></p>
+          </div>
+        </article>
+        <article class="realm mortal reveal">
+          <div class="tag">Center<strong>The Mortal World</strong></div>
+          <div>
+            <h3>Achilles: courage and human heroism</h3>
+            <p>The legendary Greek hero stands at the center in armor with a spear, representing courage, determination, and human heroism.</p>
+            <p class="symbol">Armor and spear: <span>readiness and bravery</span></p>
+          </div>
+        </article>
+        <article class="realm under reveal">
+          <div class="tag">Below<strong>The Underworld</strong></div>
+          <div>
+            <h3>Hades: dominion over the unknown</h3>
+            <p>Ruler of the underworld, he appears below, representing the realm of the dead and the mysteries of mortality.</p>
+            <p class="symbol">Underworld imagery: <span>his connection to death and the unseen world</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="meaning">
+    <div class="wrap">
+      <h2>Meaning and interpretation</h2>
+      <div class="meanings">
+        <div class="meaning">
+          <h3>Factual meaning</h3>
+          <p>The artwork depicts Zeus, Achilles, and Hades, three figures associated with Greek mythology.</p>
+        </div>
+        <div class="meaning">
+          <h3>Conventional meaning</h3>
+          <p>Lightning represents Zeus’s divine power; Achilles’s armor and spear represent heroism and readiness; and Hades’s underworld setting represents his rule over the dead.</p>
+        </div>
+        <div class="meaning">
+          <h3>Subjective meaning</h3>
+          <p>Our group interprets the three figures as different forms of power: authority, courage, and the ability to face the unknown.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="message" id="message">
+    <div class="wrap">
+      <h2>Central message and realization</h2>
+      <blockquote>True strength is not measured only by authority or physical power, but also by courage, responsibility, and the ability to face the unknown.</blockquote>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Group members:</strong> Bituin, Chedric Matthie D. · Capati, Jim Henricks G. · Funcion, Paolo Miguel Q. · Guevarra, James Nathanael M.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.2});
+  els.forEach(function(e,i){e.style.transitionDelay=(i*0.12)+'s';io.observe(e);});
+})();
+</script>
+</body>
+</html>
